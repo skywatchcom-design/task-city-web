@@ -116,5 +116,29 @@
   "code": "g213",
   "date": "2026-11-19",
   "lang": "he"
+ },
+ {
+  "slug": "todo-app-that-builds-a-city",
+  "title": "To-do list apps where finished tasks build a city: a fair comparison",
+  "description": "SkyTasks, Dovilo, 3Tasks and Habitica compared: which to-do app grows a city or a world from your tasks, and who each one fits. Checked November 2026.",
+  "code": "g240",
+  "date": "2026-11-27",
+  "lang": "en"
+ },
+ {
+  "slug": "google-tasks-alternative-hebrew",
+  "title": "חלופה ל־Google Tasks בעברית: מה בודקים לפני שעוברים",
+  "description": "מה Google Tasks עושה טוב, ומה בודקים באפליקציה אחרת: משפט חופשי בעברית, תזכורת בזמן, יומן הטלפון ומשימות משותפות. נבדק בנובמבר 2026.",
+  "code": "g241",
+  "date": "2026-11-27",
+  "lang": "he"
+ },
+ {
+  "slug": "chore-app-for-roommates",
+  "title": "A chore app for roommates that ends the who-did-what argument",
+  "description": "How to split chores and groceries with roommates or a partner in one shared home: one list, whoever gets to it checks it off, and everyone sees it live.",
+  "code": "g242",
+  "date": "2026-11-27",
+  "lang": "en"
  }
 ]
