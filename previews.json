@@ -1,5 +1,10 @@
 [
  {
+  "name": "city-items",
+  "title": "מדף בנייה חדש",
+  "stamp": "20261129220139"
+ },
+ {
   "name": "coins-plus",
   "title": "מטבעות ו־SkyTasks+",
   "stamp": "20261129211501"
@@ -53,10 +58,5 @@
   "name": "calendar-elegant",
   "title": "שאר היומן",
   "stamp": "20261117131752"
- },
- {
-  "name": "team-explain",
-  "title": "הסבר על הצוות",
-  "stamp": "20261116120831"
  }
 ]

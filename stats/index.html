@@ -181,8 +181,8 @@ body.wide .panels{grid-template-columns:repeat(2,minmax(0,1fr));align-items:star
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 // Filled in by tools/publish_web.sh from tmp/ (the URL and the public key the app itself ships with).
-const SUPABASE_URL = 'https://wlsvwtvinopzuodpmqsj.supabase.co';
-const SUPABASE_KEY = 'sb_publishable_4OvvqiYTH1VsWdLjl-3eeg_CVxF_zyf';
+const SUPABASE_URL = '__SUPABASE_URL__';
+const SUPABASE_KEY = '__SUPABASE_PUBLISHABLE__';
 const API = SUPABASE_URL + '/functions/v1/stats';
 const sb = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
