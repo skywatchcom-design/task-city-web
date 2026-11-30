@@ -39,12 +39,14 @@ Contact: skywatchcom@gmail.com
 
 <!-- guides: written by tools/junior.py publish -->
 ## Guides (English)
+- [A shared family calendar that shows who is busy when](https://skytasks.pages.dev/guides/shared-family-calendar-app/)
 - [A chore app for roommates that ends the who-did-what argument](https://skytasks.pages.dev/guides/chore-app-for-roommates/)
 - [To-do list apps where finished tasks build a city: a fair comparison](https://skytasks.pages.dev/guides/todo-app-that-builds-a-city/)
 - [How to stop procrastinating on homework: start with a five-minute first step](https://skytasks.pages.dev/guides/stop-procrastinating-homework/)
 - [How to make a study plan for finals when you have one week](https://skytasks.pages.dev/guides/study-plan-finals-one-week/)
 
 ## Guides (Hebrew)
+- [איך לתכנן את חופשת חנוכה כשיש מה להשלים](https://skytasks.pages.dev/guides/hanukkah-break-study-plan/)
 - [חלופה ל־Google Tasks בעברית: מה בודקים לפני שעוברים](https://skytasks.pages.dev/guides/google-tasks-alternative-hebrew/)
 - [ניהול משימות בצוות קטן: איך מפסיקים לרדוף אחרי אנשים בוואטסאפ](https://skytasks.pages.dev/guides/small-team-tasks-whatsapp/)
 - [TickTick או SkyTasks: איזו אפליקציית משימות מתאימה לכם](https://skytasks.pages.dev/guides/ticktick-vs-skytasks/)

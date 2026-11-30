@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A shared family calendar that shows who is busy when · SkyTasks</title>
+<meta name="description" content="How to run one calendar for the whole home: events for everyone or for chosen people, a column per person, and a ping when someone moves a plan.">
+<link rel="canonical" href="https://skytasks.pages.dev/guides/shared-family-calendar-app/">
+<link rel="icon" href="../../favicon.png">
+<meta name="apple-itunes-app" content="app-id=6826658767">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SkyTasks">
+<meta property="og:locale" content="he_IL">
+<meta property="og:url" content="https://skytasks.pages.dev/guides/shared-family-calendar-app/">
+<meta property="og:title" content="A shared family calendar that shows who is busy when">
+<meta property="og:description" content="How to run one calendar for the whole home: events for everyone or for chosen people, a column per person, and a ping when someone moves a plan.">
+<meta property="og:image" content="https://skytasks.pages.dev/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "A shared family calendar that shows who is busy when", "description": "How to run one calendar for the whole home: events for everyone or for chosen people, a column per person, and a ping when someone moves a plan.", "inLanguage": "en", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": "https://skytasks.pages.dev/guides/shared-family-calendar-app/", "image": "https://skytasks.pages.dev/og.png", "author": {"@type": "Organization", "name": "SkyTasks"}, "publisher": {"@type": "Organization", "name": "SkyTasks"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SkyTasks", "item": "https://skytasks.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://skytasks.pages.dev/guides/en/"}, {"@type": "ListItem", "position": 3, "name": "A shared family calendar that shows who is busy when", "item": "https://skytasks.pages.dev/guides/shared-family-calendar-app/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does everyone need an account?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, each person joins the home from their own phone with the invite link or code."}}, {"@type": "Question", "name": "Can the others see my personal tasks?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only what belongs to the home is shared. Your own tasks stay in your account."}}, {"@type": "Question", "name": "Does it work with my phone calendar?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. SkyTasks shows the events from the calendars on your phone next to your tasks, and you choose which calendars it shows."}}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Rubik:wght@700;800&display=swap">
+<style>
+/* A guide for Google (ג'וניור DM, sketch 36, page direction A): the title is the search itself, the answer comes first,
+   then the steps, an example from the app, questions and the download. Written by tools/junior.py from an approved
+   draft; the body keeps only a few tags. Same calm day look as the landing page. */
+:root{--bg:#F7F7F4;--card:#FFFFFF;--ink:#1D2B55;--sub:#4A5268;--line:#E3E5EA;--sun:#E0A63A;--f-head:"Rubik",system-ui,sans-serif;--f-body:"Assistant",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17.5px/1.7 var(--f-body)}
+.in{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{border-bottom:1px solid var(--line)}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:8px;font:800 italic 20px var(--f-head);color:var(--ink);text-decoration:none}
+.logo img{height:27px;width:auto;display:block}
+.dl{font:700 14px var(--f-body);background:var(--ink);color:#fff;text-decoration:none;padding:9px 16px;border-radius:16px 16px 16px 4px}
+main .in{padding-block:26px 40px;display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:32px;align-items:start}
+article{display:flex;flex-direction:column;gap:14px;min-width:0;max-width:68ch}
+.crumbs{font-size:14px;color:var(--sub)}
+.crumbs a{color:var(--sub)}
+h1{font:800 clamp(26px,4vw,36px)/1.2 var(--f-head);margin:0;text-wrap:balance}
+article h2{font:700 21px/1.3 var(--f-head);margin:14px 0 0;text-wrap:balance}
+article h3{font:700 18px var(--f-head);margin:8px 0 0}
+article p,article li{margin:0}
+article ol,article ul{margin:0;padding-inline-start:24px;display:flex;flex-direction:column;gap:6px}
+article a{color:var(--ink)}
+article blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 3px;padding:12px 16px}
+article table{border-collapse:collapse;width:100%;font-size:16px;background:var(--card)}
+article th,article td{border:1px solid var(--line);padding:7px 10px;text-align:start}
+.tw{overflow-x:auto}
+.rail{display:flex;flex-direction:column;gap:4px;width:52px}
+.rail i{display:block;height:3px;background:var(--sun);border-radius:2px}
+.date{font-size:14px;color:var(--sub)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px 12px 12px 3px}
+summary{cursor:pointer;padding:11px 14px;font-weight:700}
+details p{padding:0 14px 12px}
+.cta{background:var(--ink);color:#fff;padding:18px 20px;border-radius:24px 24px 24px 6px;display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.cta h2{color:#fff;margin:0}
+.cta p{color:#D9DDEA}
+.cta a{align-self:flex-start;background:#fff;color:var(--ink);font:700 15px var(--f-body);padding:10px 18px;border-radius:16px 16px 16px 4px;text-decoration:none}
+aside{border:1px solid var(--line);background:var(--card);padding:14px 16px;font-size:15px;display:flex;flex-direction:column;gap:8px;position:sticky;top:12px;border-radius:12px 12px 12px 3px}
+aside b{font:700 15px var(--f-head)}
+aside a{color:var(--ink)}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:14px}
+footer .in{padding-block:16px;display:flex;gap:16px;flex-wrap:wrap}
+footer a{color:var(--sub)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media (max-width:820px){main .in{grid-template-columns:1fr}aside{position:static}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="logo" href="../../"><img src="/logo.png" alt="SkyTasks" width="105" height="27"></a>
+  <a class="dl" href="../../get/?s=g302">Download</a>
+</div></header>
+<main><div class="in">
+<article>
+  <nav class="crumbs" aria-label="Where am I"><a href="../../">SkyTasks</a> › <a href="../en/">Guides</a> › Studying and time</nav>
+  <h1>A shared family calendar that shows who is busy when</h1>
+  <div class="rail"><i></i><i></i><i></i></div>
+  <span class="date">Updated November 30, 2026</span>
+  <p><b>In short:</b> a shared family calendar works when everyone adds events to the same place, each event says who it is for, and you can see each person's day side by side. In SkyTasks the home calendar has a column for every person, an event can belong to the whole home or to the people you pick, and the others get a notification when an event is added or moved.</p>
+<h2>Why the group chat is not a calendar</h2>
+<p>Plans get posted in a chat, then scroll away. Two days later nobody remembers if the dentist is Tuesday or Wednesday, or who is picking up whom. A calendar keeps the plan where you look every day.</p>
+<h2>How to set it up</h2>
+<ol>
+<li><b>Make one home.</b> Create the home and send the invite link to your partner, roommates or family.</li>
+<li><b>Add events to the home.</b> When you add an event, switch it to the home and pick who is in it.</li>
+<li><b>Look at "Our home".</b> The calendar shows a column for each person, so you see at a glance who is free.</li>
+<li><b>Keep chores as tasks.</b> Groceries and chores go in the home list, where whoever gets to it checks it off.</li>
+</ol>
+<h2>An example</h2>
+<p>SkyTasks is a task manager and calendar where your life is a city: every area is a neighbourhood, and finished tasks make it grow. The home is a building in that city, with a window for each person that lights up in the evening when they did something for the home. You type "parents' evening Thursday 6 to 7", set it to the home, and everyone sees it in their column. Free on iPhone and Android.</p>
+<h2>Questions</h2>
+<details><summary>Does everyone need an account?</summary><p>Yes, each person joins the home from their own phone with the invite link or code.</p></details>
+<details><summary>Can the others see my personal tasks?</summary><p>No. Only what belongs to the home is shared. Your own tasks stay in your account.</p></details>
+<details><summary>Does it work with my phone calendar?</summary><p>Yes. SkyTasks shows the events from the calendars on your phone next to your tasks, and you choose which calendars it shows.</p></details>
+  <section class="cta" aria-labelledby="ctaH">
+    <h2 id="ctaH">Put it in SkyTasks in one sentence</h2>
+    <p>Type one sentence, like &quot;study for the bio exam Monday at 5pm&quot;, and SkyTasks gets the day and the time and reminds you before. Free on iPhone and Android.</p>
+    <a id="store" href="../../get/?s=g302">Download free for iPhone and Android</a>
+  </section>
+</article>
+<aside aria-label="More">
+  <b>More guides</b>
+  <a href="../chore-app-for-roommates/">A chore app for roommates that ends the who-did-what argument</a>
+  <a href="../todo-app-that-builds-a-city/">To-do list apps where finished tasks build a city: a fair comparison</a>
+  <a href="../stop-procrastinating-homework/">How to stop procrastinating on homework: start with a five-minute first step</a>
+  <a href="../study-plan-finals-one-week/">How to make a study plan for finals when you have one week</a>
+  
+</aside>
+</div></main>
+<footer><div class="in"><span>© SkyTasks</span><a href="../en/">All guides</a><a href="../../privacy">Privacy policy</a><a href="../../terms">Terms</a></div></footer>
+<script src="../../launch.js"></script>
+<script>
+(function(){
+  var S = window.SKY || {};
+  if (S.hit) S.hit('guide', 'g302');
+  // An iPhone goes to the App Store and an Android phone to Google Play, with this guide's tag; computers to /get/.
+  var ua = navigator.userAgent, a = document.getElementById('store');
+  if (S.store && (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1))) a.href = S.store('g302');
+  else if (S.play && S.androidLive && /Android/.test(ua)) a.href = S.play('g302');
+})();
+</script>
+</body>
+</html>

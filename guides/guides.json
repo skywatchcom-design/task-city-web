@@ -140,5 +140,21 @@
   "code": "g242",
   "date": "2026-11-27",
   "lang": "en"
+ },
+ {
+  "slug": "hanukkah-break-study-plan",
+  "title": "איך לתכנן את חופשת חנוכה כשיש מה להשלים",
+  "description": "איך מחלקים עבודות ופרקים שנדחו לחופשה בין הימים, עם ימים חופשיים באמת, בלי להשאיר הכול ליום האחרון.",
+  "code": "g301",
+  "date": "2026-11-30",
+  "lang": "he"
+ },
+ {
+  "slug": "shared-family-calendar-app",
+  "title": "A shared family calendar that shows who is busy when",
+  "description": "How to run one calendar for the whole home: events for everyone or for chosen people, a column per person, and a ping when someone moves a plan.",
+  "code": "g302",
+  "date": "2026-11-30",
+  "lang": "en"
  }
 ]
