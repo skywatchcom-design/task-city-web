@@ -70,6 +70,10 @@
   "הבית שלנו" וברשימת הקניות שלה, ומי הוסיף או סימן כל אחת מהן. כל שאר העיר שלך נשארת פרטית. כשמישהו נותן לך משימה, או מסמן
   משימה שהוספת, נשלחת לטלפון שלך התראה עם שם המשימה בלבד. ההתראות עוברות דרך שירות ההודעות של גוגל (Firebase Cloud Messaging),
   שרואה את הטקסט הזה בדרך. אפשר לעזוב את הבית בכל רגע מההגדרות; המשימות שבבית נשארות אצל מי שנשאר, ואתה מקבל עותק של מה ששויך לך.</p>
+<p>ביומן הבית, אירוע של כל הבית גלוי לכל הדיירים, ואירוע שנקבע לחלק מהדיירים גלוי רק להם ולמי שיצר אותו. בהגדרות אפשר לבחור מה הבית רואה ממך:
+  רק מה ששייך לבית (ברירת המחדל), גם מתי אתה תפוס, או להסתיר את העמודה שלך. אם בחרת "תפוס", האפליקציה שולחת לשרת רק את שעות ההתחלה והסיום של
+  האירועים, יומני הטלפון, השיעורים, המבחנים והמשימות שלך לשבועיים הקרובים, בלי שם, בלי מקום ובלי תיאור. השעות נמחקות מהשרת ברגע שמשנים את הבחירה,
+  עוזבים את הבית או מוחקים את החשבון.</p>
 <h2>צוות</h2>
 <p>כל מי שיש לו חשבון יכול לפתוח צוות קטן (עד 15 אנשים), ומי שמקבל ממנו קוד או קישור נכנס אליו. מי שבצוות רואה את השמות שבחרו לעצמם האנשים בצוות, את המשימות של הצוות, מי הוסיף,
   ביצע ואישר כל אחת מהן, ואת סגנון הבניין של כל אחד. <strong>המנהלים לא רואים שום דבר מהעיר, המשימות, היומן או החשבון האישיים שלך,</strong>
@@ -85,6 +89,13 @@
 משימה ראשונה. אתם רואים רק כמה חברים הצטרפו, לא מי הם ולא מה המשימות שלהם. באנדרואיד הקוד עובר דרך גוגל פליי (install referrer).
 כשאתם משתפים מבחן עם הכיתה, נשמרים אצלנו פרטי המבחן בלבד (מקצוע, יום, שעות, חדר ומה בחומר), וכל מי שיש לו את הקישור וחשבון
 יכול לקרוא אותם. זמני הלמידה שלכם לא משותפים. מחיקת החשבון מוחקת גם את אלה.</p>
+<h2>SkyTasks+ ותשלום</h2>
+<p>את SkyTasks+ ואת Team קונים דרך App Store או Google Play. החנות היא שגובה את התשלום, ואנחנו לא רואים את פרטי הכרטיס או את
+  אמצעי התשלום. כדי לדעת שקנית, החנות מודיעה לשירות RevenueCat, והוא מודיע לשרת שלנו. RevenueCat מקבל את מזהה החשבון שלך ב־SkyTasks
+  (מספר, בלי שם או מייל) ואת פרטי הרכישה מהחנות. אצלנו נשמרים רק המסלול, החנות, מתי הוא מתחדש או מסתיים, ואם הוא במחיר מייסדים.
+  מי שגר איתך בבית משותף, או עובד איתך בצוות, לא רואה אם אתה משלם. הוא רק נהנה מהמסלול "משפחה" או מ־Team אם יש לך.</p>
+<h2>מזג אוויר בעיר, וסרטון העיר</h2>
+<p>אם מנוי SkyTasks+ בוחר עיר למזג האוויר, האפליקציה מבקשת מ־MET Norway (המכון המטאורולוגי של נורווגיה) את התחזית לעיר הזאת. נשלחות רק הקואורדינטות של העיר שנבחרה, וכמו בכל פנייה לשרת גם כתובת ה־IP. אנחנו לא משתמשים במיקום של הטלפון. אפשר לכבות את זה בהגדרות. סרטון העיר נוצר בטלפון שלך ולא עולה לשרתים שלנו, אלא אם בחרת לשתף אותו.</p>
 <h2>מיקרופון</h2>
 <p>אם תלחץ על המיקרופון בשורת ההוספה, הדיבור מתורגם לטקסט על ידי שירות זיהוי הדיבור של המכשיר (של גוגל או של אפל). אנחנו לא שומרים הקלטות.</p>
 <h2>מה אנחנו לא עושים</h2>
@@ -103,7 +114,8 @@
 <ul>
   <li>Supabase (חשבונות, מסד נתונים ושרת, יפן).</li>
   <li>Google: כניסה עם גוגל, יומן גוגל אם חיברת, שירות ההודעות Firebase Cloud Messaging להתראות מהבית המשותף, וזיהוי דיבור במכשיר.</li>
-  <li>Gmail: המיילים שאנחנו שולחים לך (קוד אימות, איפוס סיסמה).</li>
+  <li>RevenueCat (ארצות הברית): מצב המנוי של SkyTasks+ או Team, אם קנית.</li>
+  <li>Gmail: המיילים שאנחנו שולחים לך (קוד אימות, איפוס סיסמה, ועדכון מהותי על השירות).</li>
   <li>GitHub Pages: האתר הזה וגרסת הדפדפן של האפליקציה.</li>
   <li>PostHog (אירופה): מדידה בגרסה 0.1.0+5 בלבד, עד שתימחק.</li>
 </ul>
@@ -172,6 +184,11 @@
   private. When someone gives you a task, or ticks one you added, your phone gets a notification with the task's title only. These
   notifications pass through Google's messaging service (Firebase Cloud Messaging), which sees that text on the way. You can leave the
   home at any time from settings; its tasks stay with whoever remains, and you get a copy of what was assigned to you.</p>
+<p>In the home's calendar, an event for the whole home is visible to everyone in it, and an event set for some of the people is visible only to them
+  and to whoever made it. In settings you choose what the home sees of you: only what belongs to the home (the default), also when you are busy, or
+  your column hidden. If you choose "busy", the app sends the server only the start and end times of your events, phone calendars, classes, exams and
+  tasks for the next two weeks, with no title, place or description. Those times are deleted from the server as soon as you change this choice, leave
+  the home or delete your account.</p>
 <h2>Team</h2>
 <p>Anyone with an account can open a small team (up to 15 people), and whoever gets its code or link from them joins it. People in a team see the names their teammates chose, the team's tasks, who
   added, did and approved each one, and the look of each person's building. <strong>Managers see nothing of your own city, tasks,
@@ -187,6 +204,14 @@ only that they came through you, and when they finished a first task. You see on
 are or what their tasks are. On Android the code passes through Google Play (the install referrer). When you share an exam
 with your class, we keep only the exam's details (subject, day, hours, room and what it covers), and anyone with the link
 and an account can read them. Your study sessions are not shared. Deleting your account deletes these too.</p>
+<h2>SkyTasks+ and payment</h2>
+<p>SkyTasks+ and Team are bought through the App Store or Google Play. The store takes the payment, and we never see your card or
+  payment details. To know you bought it, the store tells RevenueCat, which tells our server. RevenueCat receives your SkyTasks account
+  id (a number, no name or email) and the purchase details from the store. We keep only the plan, the store, when it renews or ends,
+  and whether it is at the founder price. People in your shared home or your team don't see whether you pay; they just get Family or
+  Team if you have it.</p>
+<h2>Weather in the city, and your city's video</h2>
+<p>If a SkyTasks+ subscriber chooses a weather city, the app asks MET Norway (the Norwegian Meteorological Institute) for that city's forecast. Only the chosen city's coordinates are sent, and, as with any request to a server, the IP address. We do not use your phone's location. You can turn this off in settings. Your city's video is made on your phone and does not reach our servers unless you choose to share it.</p>
 <h2>Microphone</h2>
 <p>If you tap the microphone in the add bar, your speech is turned into text by your device's speech recognition service (Google's or Apple's). We don't keep recordings.</p>
 <h2>What we don't do</h2>
@@ -206,7 +231,8 @@ and an account can read them. Your study sessions are not shared. Deleting your 
 <ul>
   <li>Supabase (accounts, database and server, Japan).</li>
   <li>Google: sign in with Google, Google Calendar if you connected it, Firebase Cloud Messaging for shared-home notifications, and on-device speech recognition.</li>
-  <li>Gmail: the emails we send you (verification code, password reset).</li>
+  <li>RevenueCat (USA): the state of your SkyTasks+ or Team subscription, if you bought one.</li>
+  <li>Gmail: the emails we send you (verification code, password reset, and a material update about the service).</li>
   <li>GitHub Pages: this website and the browser version of the app.</li>
   <li>PostHog (Europe): usage counts in version 0.1.0+5 only, until deleted.</li>
 </ul>

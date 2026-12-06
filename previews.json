@@ -1,5 +1,10 @@
 [
  {
+  "name": "me-character",
+  "title": "הדמות שלך",
+  "stamp": "20261206142905"
+ },
+ {
   "name": "more-room",
   "title": "יותר מקום לבנות",
   "stamp": "20261130145440"
@@ -53,10 +58,5 @@
   "name": "home-private",
   "title": "פרטיות ביומן הבית",
   "stamp": "20261119082658"
- },
- {
-  "name": "plus",
-  "title": "SkyTasks+ תיקון גרירה",
-  "stamp": "20261118125128"
  }
 ]
